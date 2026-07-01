@@ -1,0 +1,15 @@
+name: visual-web-agent
+display_name: "Visual Web Agent"
+description: "Open a URL in a browser, screenshot the visible page, and analyze it with a vision model."
+entrypoint: "visual-web-agent analyze"
+inputs:
+  - name: url
+    required: true
+    description: "HTTP or HTTPS URL to inspect."
+  - name: question
+    required: false
+    description: "Specific analysis request for the visual model."
+constraints:
+  - "Do not bypass login, paywalls, CAPTCHA, bot defenses, or explicit access restrictions."
+  - "Use screenshots as primary evidence; do not rely on hidden DOM scraping."
+  - "Block local/private network URLs unless explicitly allowed."

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visual-web-agent"
+version = "0.1.0"
+description = "Browser screenshot based visual web analysis agent."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "openai>=1.109.1,<2",
+  "playwright>=1.48.0,<2",
+]
+
+[project.scripts]
+visual-web-agent = "visual_web_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

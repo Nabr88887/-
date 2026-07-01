@@ -1,0 +1,30 @@
+{
+  "name": "yuanshen-official-comments",
+  "target": {
+    "site": "bilibili",
+    "account": "原神官方",
+    "start_url": "https://space.bilibili.com/401742377/upload/video"
+  },
+  "collection": {
+    "mode": "screenshot-only",
+    "comments_per_video": 20,
+    "backfill_comments_per_video": 100,
+    "max_videos": 1,
+    "viewport_height": 1800,
+    "request_interval_seconds": 8,
+    "rate_limit_cooldown_seconds": 300,
+    "timeout_cooldown_seconds": 60
+  },
+  "runtime": {
+    "model_env": "OPENAI_MODEL",
+    "base_url_env": "OPENAI_BASE_URL",
+    "api_key_env": "OPENAI_API_KEY"
+  },
+  "output": {
+    "root": "runs/yuanshen-pipeline"
+  },
+  "evidence": {
+    "source": "screenshots",
+    "forbidden_sources": ["dom", "html", "bilibili_api", "network_response", "cookies", "browser_profile_files"]
+  }
+}

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+.playwright-browsers/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+runs/
+browser-profile/
